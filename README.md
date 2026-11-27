@@ -65,3 +65,5 @@ Local development reports record 585 passing workspace tests (10 ignored) and, a
 Only code and test material that contributors have permission to distribute will be accepted. No proprietary game binaries, leaked assets, keys, dumps or unauthorized patches are distributed or supported. GTA VI and related marks are marks of their respective owners. This independent project is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two. Third-party marks are not covered by the repository's software license.
 
 The repository contains a [GPLv3 license](LICENSE). Original upstream copyright and license notices must be preserved and reviewed before any source publication.
+
+GtaSOS > stomx o snufx
