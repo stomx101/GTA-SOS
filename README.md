@@ -1,8 +1,13 @@
 # GTA-SOS
 
-**Experimental graphics compatibility research · Rust / Direct3D 12**
+**Unofficial Grand Theft Auto VI (GTA VI) graphics compatibility research · Rust / Direct3D 12**
 
-GTA-SOS investigates rendering correctness, resource management and performance on memory-constrained Windows PCs. This is an independent research project, not an official game or a playable release.
+<p align="center">
+  <a href="https://www.rockstargames.com/VI"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Grand_Theft_Auto_VI_logo_%28with_gradient%29.svg" width="220" alt="Grand Theft Auto VI game logo"></a>
+</p>
+<p align="center"><sub>Grand Theft Auto VI game logo — Rockstar Games. <a href="https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_VI_logo_(with_gradient).svg">Image source</a>. Shown for identification only; not the GTA-SOS project logo.</sub></p>
+
+GTA-SOS investigates graphics compatibility challenges relevant to Grand Theft Auto VI, including rendering correctness, resource management and performance on memory-constrained Windows PCs. Research and testing are limited to authorized or synthetic workloads. This is an independent research project, not an official game or a playable release.
 
 > **Status — November 27, 2026:** development documentation only. Source publication and runtime validation are pending. No downloadable build is available.
 
@@ -36,6 +41,6 @@ The development team reports 585 passing workspace tests (10 ignored) and 174 pa
 
 ## Scope and licensing
 
-Only code and test material that contributors have permission to distribute will be accepted. No proprietary game binaries, leaked assets, keys, dumps or unauthorized patches are distributed or supported. This project is not affiliated with Rockstar Games or Take-Two.
+Only code and test material that contributors have permission to distribute will be accepted. No proprietary game binaries, leaked assets, keys, dumps or unauthorized patches are distributed or supported. Grand Theft Auto VI, GTA VI and the game logo are marks of their respective owners. This independent project is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two. Third-party marks are not covered by the repository's software license.
 
 The repository contains a [GPLv3 license](LICENSE). Original upstream copyright and license notices must be preserved and reviewed before any source publication.
