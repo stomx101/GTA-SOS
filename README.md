@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/logo.svg" width="240" alt="GTA-SOS original gradient VI monogram">
+  <img src="assets/logo.svg" width="300" alt="GTA-SOS original gradient VI PC monogram">
 </p>
 
 <h1 align="center">GTA-SOS</h1>
 
-<p align="center"><strong>Unofficial GTA VI graphics compatibility research</strong><br>Rust · Direct3D 12 · Performance &amp; rendering correctness</p>
+<p align="center"><strong>Unofficial GTA VI graphics compatibility research</strong><br>PC · Rust · Direct3D 12 · Performance &amp; rendering correctness</p>
 
 GTA-SOS investigates graphics compatibility challenges relevant to GTA VI, including rendering correctness, resource management and performance on memory-constrained Windows PCs. Research and testing are limited to authorized or synthetic workloads. This is an independent research project, not an official game or a playable release.
 
@@ -23,11 +23,25 @@ GTA-SOS investigates graphics compatibility challenges relevant to GTA VI, inclu
 
 ## Reference hardware
 
-Intel Core i5-11400H, NVIDIA GeForce RTX 2050 (4 GB VRAM), 16 GB RAM, Windows.
+| Component | Development PC |
+| --- | --- |
+| System | ASUS TUF F17 laptop (FX706HF) |
+| CPU | Intel Core i5-11400H |
+| Dedicated GPU | NVIDIA GeForce RTX 2050, 4 GB VRAM |
+| Integrated GPU | Intel UHD Graphics |
+| System memory | 16 GB RAM (15.7 GB shown by Windows) |
+| Storage | Internal NVMe SSD and external SATA SSD |
+| Platform | Windows / Direct3D 12 |
+
+## PC development observations
+
+Earlier local observations showed visible character geometry, facial details and materials in indoor scenes, with approximately 2 FPS displayed and frame times of 416.7–449.5 ms. Lighting and other visual defects remained. This is historical, preliminary evidence, not a validated gameplay benchmark or a performance claim for the latest candidate.
+
+A subsequent loading attempt ended before the world marker because of a memory guard; it was later identified as using an older executable. The current build still requires matched runtime validation. See [benchmark notes](docs/BENCHMARKS.md).
 
 ## Verification snapshot
 
-The development team reports 585 passing workspace tests (10 ignored) and 174 passing GPU diagnostic tests (3 ignored) on an earlier candidate, with Clippy passing. These are local reports, not CI results for this repository. The most recent integrated candidate has not yet received a complete runtime validation. No current gameplay FPS or memory savings are claimed.
+Local development reports record 585 passing workspace tests (10 ignored) and, after further integration, 179 passing GPU diagnostic tests (3 ignored), with Clippy passing. These are separate test snapshots, not a single final build result. These are local reports, not CI results for this repository. The most recent integrated candidate has not yet received a complete runtime validation. No validated current gameplay FPS or memory savings are claimed.
 
 ## Documentation
 
