@@ -1,7 +1,10 @@
-# GTA-SOS
+<p align="center">
+  <img src="assets/logo.svg" width="240" alt="GTA-SOS original gradient VI monogram">
+</p>
 
-**Unofficial GTA VI graphics compatibility research · Rust / Direct3D 12**
+<h1 align="center">GTA-SOS</h1>
 
+<p align="center"><strong>Unofficial GTA VI graphics compatibility research</strong><br>Rust · Direct3D 12 · Performance &amp; rendering correctness</p>
 
 GTA-SOS investigates graphics compatibility challenges relevant to GTA VI, including rendering correctness, resource management and performance on memory-constrained Windows PCs. Research and testing are limited to authorized or synthetic workloads. This is an independent research project, not an official game or a playable release.
 
